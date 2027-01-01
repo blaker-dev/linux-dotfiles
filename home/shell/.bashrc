@@ -23,17 +23,15 @@ if [ -d ~/.bashrc.d ]; then
   done
 fi
 unset rc
+
 alias qdbus="qdbus6"
 alias ks="kitten ssh"
 alias leet="cd ~/Documents/neet-leetcode/sol"
-alias lcc="git add . && git commit -m \"solution: update practice\" && git push origin main" # [L]eet[Code [C]ommit
+alias lcc="git add . && git commit -m \"solution: update practice\" && git push origin main" # [L]eet [C]ode [C]ommit
 
 alias ts="tailscale"
-alias bwifi="nmcli device wifi connect Blake’s\ iPhone password a19r29dgoyym"
-
 alias mirror="uxplay -n \"brob\""
 
-alias view="xdg-open"
 alias windows="cd ~/win-con && docker compose up -d && firefox http://localhost:8006" # run docurr/windows
 
 # EHC commands
@@ -61,9 +59,6 @@ alias attu6="ks -i ~/.ssh/id_ed25519 blaker1@attu6.cs.washington.edu"
 alias attu7="ks -i ~/.ssh/id_ed25519 blaker1@attu6.cs.washington.edu"
 alias attu8="ks -i ~/.ssh/id_ed25519 blaker1@attu8.cs.washington.edu"
 alias attu9="ks -i ~/.ssh/id_ed25519 blaker1@attu9.cs.washington.edu"
-
-# 333 alias
-alias val="valgrind --leak-check=full"
 
 # ds alias
 alias poke="cd ~/Documents/proj/pokeplatinum/"
