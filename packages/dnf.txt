@@ -14,7 +14,6 @@ docker-ce-cli
 docker-compose-plugin
 dolphin
 dotnet-sdk-10.0
-f5vpn
 fastfetch
 fd-find
 ffmpeg-libs
